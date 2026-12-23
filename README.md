@@ -31,7 +31,7 @@ An interactive Power BI dashboard designed to analyze Netflix movies and TV show
 
 🖼️ Dashboard Preview
 
-Add your dashboard screenshot here.
+![Netflix Power BI Dashboard](Dashboard_screenshot.png)
 
 👨‍💻 Author
 
